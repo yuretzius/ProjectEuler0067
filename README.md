@@ -1,7 +1,7 @@
 # ProjectEuler0067
 My work on
 
-problem #67 of projecteuler.net:
+[problem #67 of projecteuler.net](https://projecteuler.net/problem=67):
 
 Maximum Path Sum II
 
