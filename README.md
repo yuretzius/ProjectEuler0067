@@ -3,7 +3,7 @@ My work on
 
 [problem #67 of projecteuler.net](https://projecteuler.net/problem=67):
 
-Maximum Path Sum II
+### Maximum Path Sum II
 
 By starting at the top of the triangle below and moving to adjacent numbers on the row below, the maximum total from top to bottom is $23$.
 
@@ -18,12 +18,10 @@ Find the maximum total from top to bottom in [0067_triangle.txt](https://github.
 
 **NOTE:** This is a much more difficult version of [Problem 18](https://github.com/yuretzius/ProjectEuler0018). It is not possible to try every route to solve this problem, as there are $2^{99}$ altogether! If you could check one trillion ($10^{12}$) routes every second it would take over twenty billion years to check them all. There is an efficient algorithm to solve it. ;o)
 
-Completed on Thu, 25 Feb 2021, 14:50
+*Completed on Thu, 25 Feb 2021, 14:50*
 
-#######################################################################################
-Please note: Project Euler's policy allows publication of solutions for the first 100 problems,
-that's why I am sharing my work here for reference and educational purposes.
-#######################################################################################
+> [!NOTE]
+> Project Euler's policy allows publication of solutions for the first 100 problems, that's why I am sharing my work here for reference and educational purposes.
 
 This is the same solution as in [Problem 18](https://github.com/yuretzius/ProjectEuler0018), only with different input.
 
